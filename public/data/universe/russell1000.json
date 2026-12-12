@@ -1,0 +1,4099 @@
+{
+  "source": "russell1000",
+  "url": "https://en.wikipedia.org/wiki/List_of_Russell_1000_companies",
+  "fetchedAt": "2026-12-12T20:25:47.433Z",
+  "items": [
+    {
+      "symbol": "MMM",
+      "name": "3M"
+    },
+    {
+      "symbol": "AOS",
+      "name": "A. O. Smith"
+    },
+    {
+      "symbol": "AAON",
+      "name": "AAON"
+    },
+    {
+      "symbol": "ABT",
+      "name": "Abbott Laboratories"
+    },
+    {
+      "symbol": "ABBV",
+      "name": "AbbVie"
+    },
+    {
+      "symbol": "ACN",
+      "name": "Accenture"
+    },
+    {
+      "symbol": "AYI",
+      "name": "Acuity Brands"
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe Inc."
+    },
+    {
+      "symbol": "ADT",
+      "name": "ADT Inc."
+    },
+    {
+      "symbol": "WMS",
+      "name": "Advanced Drainage Systems"
+    },
+    {
+      "symbol": "AEIS",
+      "name": "Advanced Energy"
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices"
+    },
+    {
+      "symbol": "ACM",
+      "name": "AECOM"
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment"
+    },
+    {
+      "symbol": "AMG",
+      "name": "Affiliated Managers Group"
+    },
+    {
+      "symbol": "AFRM",
+      "name": "Affirm Holdings"
+    },
+    {
+      "symbol": "AFL",
+      "name": "Aflac"
+    },
+    {
+      "symbol": "AGCO",
+      "name": "AGCO"
+    },
+    {
+      "symbol": "A",
+      "name": "Agilent Technologies"
+    },
+    {
+      "symbol": "ADC",
+      "name": "Agree Realty"
+    },
+    {
+      "symbol": "AGNC",
+      "name": "AGNC Investment"
+    },
+    {
+      "symbol": "APD",
+      "name": "Air Products"
+    },
+    {
+      "symbol": "ABNB",
+      "name": "Airbnb"
+    },
+    {
+      "symbol": "AKAM",
+      "name": "Akamai Technologies"
+    },
+    {
+      "symbol": "ALK",
+      "name": "Alaska Air Group"
+    },
+    {
+      "symbol": "ALB",
+      "name": "Albemarle Corporation"
+    },
+    {
+      "symbol": "ACI",
+      "name": "Albertsons"
+    },
+    {
+      "symbol": "AA",
+      "name": "Alcoa"
+    },
+    {
+      "symbol": "ARE",
+      "name": "Alexandria Real Estate Equities"
+    },
+    {
+      "symbol": "ALGN",
+      "name": "Align Technology"
+    },
+    {
+      "symbol": "ALLE",
+      "name": "Allegion"
+    },
+    {
+      "symbol": "ALGM",
+      "name": "Allegro MicroSystems"
+    },
+    {
+      "symbol": "LNT",
+      "name": "Alliant Energy"
+    },
+    {
+      "symbol": "ALSN",
+      "name": "Allison Transmission"
+    },
+    {
+      "symbol": "ALL",
+      "name": "Allstate"
+    },
+    {
+      "symbol": "ALLY",
+      "name": "Ally Financial"
+    },
+    {
+      "symbol": "ALM",
+      "name": "Almonty Industries"
+    },
+    {
+      "symbol": "ALNY",
+      "name": "Alnylam Pharmaceuticals"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet (Class A)"
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet (Class C)"
+    },
+    {
+      "symbol": "MO",
+      "name": "Altria"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon"
+    },
+    {
+      "symbol": "AMCR",
+      "name": "Amcor"
+    },
+    {
+      "symbol": "DOX",
+      "name": "Amdocs"
+    },
+    {
+      "symbol": "AMTM",
+      "name": "Amentum"
+    },
+    {
+      "symbol": "AS",
+      "name": "Amer Sports"
+    },
+    {
+      "symbol": "AEE",
+      "name": "Ameren"
+    },
+    {
+      "symbol": "AAL",
+      "name": "American Airlines Group"
+    },
+    {
+      "symbol": "AEP",
+      "name": "American Electric Power"
+    },
+    {
+      "symbol": "AXP",
+      "name": "American Express"
+    },
+    {
+      "symbol": "AFG",
+      "name": "American Financial Group"
+    },
+    {
+      "symbol": "AHR",
+      "name": "American Healthcare REIT"
+    },
+    {
+      "symbol": "AMH",
+      "name": "American Homes 4 Rent"
+    },
+    {
+      "symbol": "AIG",
+      "name": "American International Group"
+    },
+    {
+      "symbol": "AMT",
+      "name": "American Tower"
+    },
+    {
+      "symbol": "AWK",
+      "name": "American Water Works"
+    },
+    {
+      "symbol": "COLD",
+      "name": "Americold"
+    },
+    {
+      "symbol": "AMP",
+      "name": "Ameriprise Financial"
+    },
+    {
+      "symbol": "AME",
+      "name": "Ametek"
+    },
+    {
+      "symbol": "AMGN",
+      "name": "Amgen"
+    },
+    {
+      "symbol": "AMKR",
+      "name": "Amkor Technology"
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol"
+    },
+    {
+      "symbol": "ADI",
+      "name": "Analog Devices"
+    },
+    {
+      "symbol": "AU",
+      "name": "AngloGold Ashanti"
+    },
+    {
+      "symbol": "NLY",
+      "name": "Annaly Capital Management"
+    },
+    {
+      "symbol": "AM",
+      "name": "Antero Midstream"
+    },
+    {
+      "symbol": "AR",
+      "name": "Antero Resources"
+    },
+    {
+      "symbol": "AON",
+      "name": "Aon plc"
+    },
+    {
+      "symbol": "APA",
+      "name": "APA Corporation"
+    },
+    {
+      "symbol": "APG",
+      "name": "APi Group"
+    },
+    {
+      "symbol": "APO",
+      "name": "Apollo Global Management"
+    },
+    {
+      "symbol": "APPF",
+      "name": "AppFolio"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc."
+    },
+    {
+      "symbol": "APLD",
+      "name": "Applied Digital"
+    },
+    {
+      "symbol": "AIT",
+      "name": "Applied Industrial Technologies"
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials"
+    },
+    {
+      "symbol": "AAOI",
+      "name": "Applied Optoelectronics"
+    },
+    {
+      "symbol": "APP",
+      "name": "AppLovin"
+    },
+    {
+      "symbol": "ATR",
+      "name": "AptarGroup"
+    },
+    {
+      "symbol": "APTV",
+      "name": "Aptiv"
+    },
+    {
+      "symbol": "ARMK",
+      "name": "Aramark"
+    },
+    {
+      "symbol": "ACGL",
+      "name": "Arch Capital Group"
+    },
+    {
+      "symbol": "ADM",
+      "name": "Archer Daniels Midland"
+    },
+    {
+      "symbol": "ARES",
+      "name": "Ares Management"
+    },
+    {
+      "symbol": "ANET",
+      "name": "Arista Networks"
+    },
+    {
+      "symbol": "AWI",
+      "name": "Armstrong World Industries"
+    },
+    {
+      "symbol": "ARW",
+      "name": "Arrow Electronics"
+    },
+    {
+      "symbol": "ARWR",
+      "name": "Arrowhead Pharmaceuticals"
+    },
+    {
+      "symbol": "AJG",
+      "name": "Arthur J. Gallagher & Co."
+    },
+    {
+      "symbol": "ASND",
+      "name": "Ascendis Pharma"
+    },
+    {
+      "symbol": "AIZ",
+      "name": "Assurant"
+    },
+    {
+      "symbol": "AGO",
+      "name": "Assured Guaranty"
+    },
+    {
+      "symbol": "ALAB",
+      "name": "Astera Labs"
+    },
+    {
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile"
+    },
+    {
+      "symbol": "T",
+      "name": "AT&T"
+    },
+    {
+      "symbol": "ATI",
+      "name": "ATI Inc."
+    },
+    {
+      "symbol": "TEAM",
+      "name": "Atlassian"
+    },
+    {
+      "symbol": "ATO",
+      "name": "Atmos Energy"
+    },
+    {
+      "symbol": "AUGO",
+      "name": "Aura Minerals"
+    },
+    {
+      "symbol": "AUR",
+      "name": "Aurora Innovation"
+    },
+    {
+      "symbol": "ADSK",
+      "name": "Autodesk"
+    },
+    {
+      "symbol": "ADP",
+      "name": "Automatic Data Processing"
+    },
+    {
+      "symbol": "AN",
+      "name": "AutoNation"
+    },
+    {
+      "symbol": "AZO",
+      "name": "AutoZone"
+    },
+    {
+      "symbol": "AVTR",
+      "name": "Avantor"
+    },
+    {
+      "symbol": "AVY",
+      "name": "Avery Dennison"
+    },
+    {
+      "symbol": "CAR",
+      "name": "Avis Budget Group"
+    },
+    {
+      "symbol": "AVT",
+      "name": "Avnet"
+    },
+    {
+      "symbol": "AXTA",
+      "name": "Axalta"
+    },
+    {
+      "symbol": "AXS",
+      "name": "AXIS Capital"
+    },
+    {
+      "symbol": "AXON",
+      "name": "Axon Enterprise"
+    },
+    {
+      "symbol": "AXSM",
+      "name": "Axsome Therapeutics"
+    },
+    {
+      "symbol": "BKR",
+      "name": "Baker Hughes"
+    },
+    {
+      "symbol": "BALL",
+      "name": "Ball Corporation"
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America"
+    },
+    {
+      "symbol": "OZK",
+      "name": "Bank OZK"
+    },
+    {
+      "symbol": "BBWI",
+      "name": "Bath & Body Works, Inc."
+    },
+    {
+      "symbol": "BAX",
+      "name": "Baxter International"
+    },
+    {
+      "symbol": "BDX",
+      "name": "Becton Dickinson"
+    },
+    {
+      "symbol": "BSY",
+      "name": "Bentley Systems"
+    },
+    {
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway"
+    },
+    {
+      "symbol": "BBY",
+      "name": "Best Buy"
+    },
+    {
+      "symbol": "BILL",
+      "name": "Bill.com"
+    },
+    {
+      "symbol": "BIO",
+      "name": "Bio-Rad Laboratories"
+    },
+    {
+      "symbol": "BIIB",
+      "name": "Biogen"
+    },
+    {
+      "symbol": "BMRN",
+      "name": "BioMarin Pharmaceutical"
+    },
+    {
+      "symbol": "BIRK",
+      "name": "Birkenstock"
+    },
+    {
+      "symbol": "BMNR",
+      "name": "Bitmine Immersion Technologies"
+    },
+    {
+      "symbol": "BJ",
+      "name": "BJ's Wholesale Club"
+    },
+    {
+      "symbol": "BLK",
+      "name": "BlackRock"
+    },
+    {
+      "symbol": "BX",
+      "name": "Blackstone Inc."
+    },
+    {
+      "symbol": "HRB",
+      "name": "H&R Block"
+    },
+    {
+      "symbol": "XYZ",
+      "name": "Block, Inc."
+    },
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy"
+    },
+    {
+      "symbol": "OWL",
+      "name": "Blue Owl Capital"
+    },
+    {
+      "symbol": "BNY",
+      "name": "BNY Mellon"
+    },
+    {
+      "symbol": "BA",
+      "name": "Boeing"
+    },
+    {
+      "symbol": "BOKF",
+      "name": "BOK Financial Corporation"
+    },
+    {
+      "symbol": "BKNG",
+      "name": "Booking Holdings"
+    },
+    {
+      "symbol": "BAH",
+      "name": "Booz Allen Hamilton"
+    },
+    {
+      "symbol": "BWA",
+      "name": "BorgWarner"
+    },
+    {
+      "symbol": "BSX",
+      "name": "Boston Scientific"
+    },
+    {
+      "symbol": "BYD",
+      "name": "Boyd Gaming"
+    },
+    {
+      "symbol": "BBIO",
+      "name": "BridgeBio Pharma"
+    },
+    {
+      "symbol": "BFAM",
+      "name": "Bright Horizons"
+    },
+    {
+      "symbol": "BHF",
+      "name": "Brighthouse Financial"
+    },
+    {
+      "symbol": "BMY",
+      "name": "Bristol Myers Squibb"
+    },
+    {
+      "symbol": "BRX",
+      "name": "Brixmor Property Group"
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom"
+    },
+    {
+      "symbol": "BR",
+      "name": "Broadridge Financial Solutions"
+    },
+    {
+      "symbol": "BAM",
+      "name": "Brookfield Asset Management"
+    },
+    {
+      "symbol": "BEPC",
+      "name": "Brookfield Renewable Partners"
+    },
+    {
+      "symbol": "BRO",
+      "name": "Brown & Brown"
+    },
+    {
+      "symbol": "BF-A",
+      "name": "Brown–Forman (Class A)"
+    },
+    {
+      "symbol": "BF-B",
+      "name": "Brown–Forman (Class B)"
+    },
+    {
+      "symbol": "BRKR",
+      "name": "Bruker"
+    },
+    {
+      "symbol": "BC",
+      "name": "Brunswick Corporation"
+    },
+    {
+      "symbol": "BLDR",
+      "name": "Builders FirstSource"
+    },
+    {
+      "symbol": "BLSH",
+      "name": "Bullish"
+    },
+    {
+      "symbol": "BG",
+      "name": "Bunge Global"
+    },
+    {
+      "symbol": "BURL",
+      "name": "Burlington Stores"
+    },
+    {
+      "symbol": "BWXT",
+      "name": "BWX Technologies"
+    },
+    {
+      "symbol": "BXP",
+      "name": "BXP, Inc."
+    },
+    {
+      "symbol": "CHRW",
+      "name": "C.H. Robinson"
+    },
+    {
+      "symbol": "CACI",
+      "name": "CACI"
+    },
+    {
+      "symbol": "CDNS",
+      "name": "Cadence Design Systems"
+    },
+    {
+      "symbol": "CZR",
+      "name": "Caesars Entertainment"
+    },
+    {
+      "symbol": "CPT",
+      "name": "Camden Property Trust"
+    },
+    {
+      "symbol": "CPB",
+      "name": "Campbell's"
+    },
+    {
+      "symbol": "COF",
+      "name": "Capital One"
+    },
+    {
+      "symbol": "CAH",
+      "name": "Cardinal Health"
+    },
+    {
+      "symbol": "CAI",
+      "name": "Caris Life Sciences"
+    },
+    {
+      "symbol": "CSL",
+      "name": "Carlisle Companies"
+    },
+    {
+      "symbol": "CG",
+      "name": "Carlyle Group (The)"
+    },
+    {
+      "symbol": "KMX",
+      "name": "CarMax"
+    },
+    {
+      "symbol": "CCL",
+      "name": "Carnival Corporation"
+    },
+    {
+      "symbol": "CRS",
+      "name": "Carpenter Technology Corporation"
+    },
+    {
+      "symbol": "CARR",
+      "name": "Carrier Global"
+    },
+    {
+      "symbol": "CVNA",
+      "name": "Carvana"
+    },
+    {
+      "symbol": "CASY",
+      "name": "Casey's"
+    },
+    {
+      "symbol": "CAT",
+      "name": "Caterpillar Inc."
+    },
+    {
+      "symbol": "CAVA",
+      "name": "Cava Group"
+    },
+    {
+      "symbol": "CBOE",
+      "name": "Cboe Global Markets"
+    },
+    {
+      "symbol": "CBRE",
+      "name": "CBRE Group"
+    },
+    {
+      "symbol": "CCC",
+      "name": "CCC Intelligent Solutions"
+    },
+    {
+      "symbol": "CDW",
+      "name": "CDW"
+    },
+    {
+      "symbol": "CE",
+      "name": "Celanese"
+    },
+    {
+      "symbol": "CELH",
+      "name": "Celsius Holdings"
+    },
+    {
+      "symbol": "COR",
+      "name": "Cencora"
+    },
+    {
+      "symbol": "CNC",
+      "name": "Centene"
+    },
+    {
+      "symbol": "CNP",
+      "name": "Centerpoint Energy"
+    },
+    {
+      "symbol": "CBC",
+      "name": "Central Bancompany"
+    },
+    {
+      "symbol": "CF",
+      "name": "CF Industries"
+    },
+    {
+      "symbol": "CRL",
+      "name": "Charles River Laboratories"
+    },
+    {
+      "symbol": "SCHW",
+      "name": "Charles Schwab Corporation"
+    },
+    {
+      "symbol": "CHTR",
+      "name": "Charter Communications"
+    },
+    {
+      "symbol": "CHE",
+      "name": "Chemed Corporation"
+    },
+    {
+      "symbol": "LNG",
+      "name": "Cheniere Energy"
+    },
+    {
+      "symbol": "CVX",
+      "name": "Chevron Corporation"
+    },
+    {
+      "symbol": "CHWY",
+      "name": "Chewy"
+    },
+    {
+      "symbol": "CHYM",
+      "name": "Chime Financial"
+    },
+    {
+      "symbol": "CMG",
+      "name": "Chipotle Mexican Grill"
+    },
+    {
+      "symbol": "CHH",
+      "name": "Choice Hotels"
+    },
+    {
+      "symbol": "CHRD",
+      "name": "Chord Energy"
+    },
+    {
+      "symbol": "CB",
+      "name": "Chubb Limited"
+    },
+    {
+      "symbol": "CHD",
+      "name": "Church & Dwight"
+    },
+    {
+      "symbol": "CHDN",
+      "name": "Churchill Downs Incorporated"
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena"
+    },
+    {
+      "symbol": "CI",
+      "name": "Cigna"
+    },
+    {
+      "symbol": "CINF",
+      "name": "Cincinnati Financial"
+    },
+    {
+      "symbol": "CTAS",
+      "name": "Cintas"
+    },
+    {
+      "symbol": "CRCL",
+      "name": "Circle Internet Group"
+    },
+    {
+      "symbol": "CRUS",
+      "name": "Cirrus Logic"
+    },
+    {
+      "symbol": "CSCO",
+      "name": "Cisco"
+    },
+    {
+      "symbol": "C",
+      "name": "Citigroup"
+    },
+    {
+      "symbol": "CFG",
+      "name": "Citizens Financial Group"
+    },
+    {
+      "symbol": "CLH",
+      "name": "Clean Harbors"
+    },
+    {
+      "symbol": "CWEN",
+      "name": "Clearway Energy (Class C)"
+    },
+    {
+      "symbol": "CLF",
+      "name": "Cleveland-Cliffs"
+    },
+    {
+      "symbol": "CLX",
+      "name": "Clorox"
+    },
+    {
+      "symbol": "NET",
+      "name": "Cloudflare"
+    },
+    {
+      "symbol": "CME",
+      "name": "CME Group"
+    },
+    {
+      "symbol": "CMS",
+      "name": "CMS Energy"
+    },
+    {
+      "symbol": "CNA",
+      "name": "CNA Financial"
+    },
+    {
+      "symbol": "CNH",
+      "name": "CNH Industrial"
+    },
+    {
+      "symbol": "KO",
+      "name": "Coca-Cola Company (The)"
+    },
+    {
+      "symbol": "COKE",
+      "name": "Coca-Cola Consolidated"
+    },
+    {
+      "symbol": "CDE",
+      "name": "Coeur Mining"
+    },
+    {
+      "symbol": "CGNX",
+      "name": "Cognex Corporation"
+    },
+    {
+      "symbol": "CTSH",
+      "name": "Cognizant"
+    },
+    {
+      "symbol": "COHR",
+      "name": "Coherent Corp."
+    },
+    {
+      "symbol": "COIN",
+      "name": "Coinbase"
+    },
+    {
+      "symbol": "CL",
+      "name": "Colgate-Palmolive"
+    },
+    {
+      "symbol": "COLB",
+      "name": "Columbia Banking System"
+    },
+    {
+      "symbol": "COLM",
+      "name": "Columbia Sportswear"
+    },
+    {
+      "symbol": "CMCSA",
+      "name": "Comcast"
+    },
+    {
+      "symbol": "FIX",
+      "name": "Comfort Systems USA"
+    },
+    {
+      "symbol": "CBSH",
+      "name": "Commerce Bancshares"
+    },
+    {
+      "symbol": "CAG",
+      "name": "Conagra Brands"
+    },
+    {
+      "symbol": "COP",
+      "name": "ConocoPhillips"
+    },
+    {
+      "symbol": "ED",
+      "name": "Consolidated Edison"
+    },
+    {
+      "symbol": "STZ",
+      "name": "Constellation Brands"
+    },
+    {
+      "symbol": "CEG",
+      "name": "Constellation Energy"
+    },
+    {
+      "symbol": "COO",
+      "name": "Cooper Companies (The)"
+    },
+    {
+      "symbol": "CPRT",
+      "name": "Copart"
+    },
+    {
+      "symbol": "CORT",
+      "name": "Corcept Therapeutics"
+    },
+    {
+      "symbol": "CNM",
+      "name": "Core & Main"
+    },
+    {
+      "symbol": "CRBG",
+      "name": "Corebridge Financial"
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave"
+    },
+    {
+      "symbol": "GLW",
+      "name": "Corning Inc."
+    },
+    {
+      "symbol": "CPAY",
+      "name": "Corpay"
+    },
+    {
+      "symbol": "CTVA",
+      "name": "Corteva"
+    },
+    {
+      "symbol": "CSGP",
+      "name": "CoStar Group"
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco"
+    },
+    {
+      "symbol": "CPNG",
+      "name": "Coupang"
+    },
+    {
+      "symbol": "CUZ",
+      "name": "Cousins Properties"
+    },
+    {
+      "symbol": "CR",
+      "name": "Crane Co."
+    },
+    {
+      "symbol": "CACC",
+      "name": "Credit Acceptance"
+    },
+    {
+      "symbol": "CRDO",
+      "name": "Credo Technology Group"
+    },
+    {
+      "symbol": "CRH",
+      "name": "CRH plc"
+    },
+    {
+      "symbol": "CROX",
+      "name": "Crocs"
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike"
+    },
+    {
+      "symbol": "CCI",
+      "name": "Crown Castle"
+    },
+    {
+      "symbol": "CCK",
+      "name": "Crown Holdings"
+    },
+    {
+      "symbol": "CSX",
+      "name": "CSX Corporation"
+    },
+    {
+      "symbol": "CUBE",
+      "name": "CubeSmart"
+    },
+    {
+      "symbol": "CMI",
+      "name": "Cummins"
+    },
+    {
+      "symbol": "CW",
+      "name": "Curtiss-Wright"
+    },
+    {
+      "symbol": "CVS",
+      "name": "CVS Health"
+    },
+    {
+      "symbol": "DHI",
+      "name": "D. R. Horton"
+    },
+    {
+      "symbol": "DHR",
+      "name": "Danaher Corporation"
+    },
+    {
+      "symbol": "DRI",
+      "name": "Darden Restaurants"
+    },
+    {
+      "symbol": "DAR",
+      "name": "Darling Ingredients"
+    },
+    {
+      "symbol": "DDOG",
+      "name": "Datadog"
+    },
+    {
+      "symbol": "DVA",
+      "name": "DaVita"
+    },
+    {
+      "symbol": "DECK",
+      "name": "Deckers Brands"
+    },
+    {
+      "symbol": "DE",
+      "name": "Deere & Company"
+    },
+    {
+      "symbol": "DAL",
+      "name": "Delta Air Lines"
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies"
+    },
+    {
+      "symbol": "DVN",
+      "name": "Devon Energy"
+    },
+    {
+      "symbol": "DXCM",
+      "name": "Dexcom"
+    },
+    {
+      "symbol": "FANG",
+      "name": "Diamondback Energy"
+    },
+    {
+      "symbol": "DKS",
+      "name": "Dick's Sporting Goods"
+    },
+    {
+      "symbol": "DLR",
+      "name": "Digital Realty"
+    },
+    {
+      "symbol": "DOCN",
+      "name": "DigitalOcean"
+    },
+    {
+      "symbol": "DDS",
+      "name": "Dillard's"
+    },
+    {
+      "symbol": "DOCU",
+      "name": "DocuSign"
+    },
+    {
+      "symbol": "DLB",
+      "name": "Dolby Laboratories"
+    },
+    {
+      "symbol": "DG",
+      "name": "Dollar General"
+    },
+    {
+      "symbol": "DLTR",
+      "name": "Dollar Tree"
+    },
+    {
+      "symbol": "D",
+      "name": "Dominion Energy"
+    },
+    {
+      "symbol": "DPZ",
+      "name": "Domino's"
+    },
+    {
+      "symbol": "DCI",
+      "name": "Donaldson Company"
+    },
+    {
+      "symbol": "DASH",
+      "name": "DoorDash"
+    },
+    {
+      "symbol": "DOV",
+      "name": "Dover Corporation"
+    },
+    {
+      "symbol": "DOW",
+      "name": "Dow Inc."
+    },
+    {
+      "symbol": "DOCS",
+      "name": "Doximity"
+    },
+    {
+      "symbol": "DPC",
+      "name": "DPC Holdings"
+    },
+    {
+      "symbol": "DKNG",
+      "name": "DraftKings"
+    },
+    {
+      "symbol": "DBX",
+      "name": "Dropbox"
+    },
+    {
+      "symbol": "DTM",
+      "name": "DT Midstream"
+    },
+    {
+      "symbol": "DTE",
+      "name": "DTE Energy"
+    },
+    {
+      "symbol": "DUK",
+      "name": "Duke Energy"
+    },
+    {
+      "symbol": "DUOL",
+      "name": "Duolingo"
+    },
+    {
+      "symbol": "DD",
+      "name": "DuPont"
+    },
+    {
+      "symbol": "BROS",
+      "name": "Dutch Bros Inc."
+    },
+    {
+      "symbol": "DY",
+      "name": "Dycom Industries"
+    },
+    {
+      "symbol": "DT",
+      "name": "Dynatrace"
+    },
+    {
+      "symbol": "ELF",
+      "name": "e.l.f. Beauty"
+    },
+    {
+      "symbol": "EXP",
+      "name": "Eagle Materials"
+    },
+    {
+      "symbol": "EWBC",
+      "name": "East West Bancorp"
+    },
+    {
+      "symbol": "EGP",
+      "name": "EastGroup Properties"
+    },
+    {
+      "symbol": "EMN",
+      "name": "Eastman Chemical Company"
+    },
+    {
+      "symbol": "ETN",
+      "name": "Eaton Corporation"
+    },
+    {
+      "symbol": "EBAY",
+      "name": "eBay"
+    },
+    {
+      "symbol": "ECHO",
+      "name": "EchoStar"
+    },
+    {
+      "symbol": "ECL",
+      "name": "Ecolab"
+    },
+    {
+      "symbol": "EIX",
+      "name": "Edison International"
+    },
+    {
+      "symbol": "EW",
+      "name": "Edwards Lifesciences"
+    },
+    {
+      "symbol": "ELAN",
+      "name": "Elanco"
+    },
+    {
+      "symbol": "ESTC",
+      "name": "Elastic NV"
+    },
+    {
+      "symbol": "ESI",
+      "name": "Element Solutions"
+    },
+    {
+      "symbol": "ELV",
+      "name": "Elevance Health"
+    },
+    {
+      "symbol": "EME",
+      "name": "Emcor"
+    },
+    {
+      "symbol": "EMR",
+      "name": "Emerson Electric"
+    },
+    {
+      "symbol": "EHC",
+      "name": "Encompass Health"
+    },
+    {
+      "symbol": "ENPH",
+      "name": "Enphase Energy"
+    },
+    {
+      "symbol": "ENSG",
+      "name": "Ensign Group"
+    },
+    {
+      "symbol": "ENTG",
+      "name": "Entegris"
+    },
+    {
+      "symbol": "ETR",
+      "name": "Entergy"
+    },
+    {
+      "symbol": "NVST",
+      "name": "Envista"
+    },
+    {
+      "symbol": "EOG",
+      "name": "EOG Resources"
+    },
+    {
+      "symbol": "EPAM",
+      "name": "EPAM Systems"
+    },
+    {
+      "symbol": "EPR",
+      "name": "EPR Properties"
+    },
+    {
+      "symbol": "EQT",
+      "name": "EQT Corporation"
+    },
+    {
+      "symbol": "EFX",
+      "name": "Equifax"
+    },
+    {
+      "symbol": "EQIX",
+      "name": "Equinix"
+    },
+    {
+      "symbol": "EQH",
+      "name": "Equitable Holdings"
+    },
+    {
+      "symbol": "ELS",
+      "name": "Equity Lifestyle Properties"
+    },
+    {
+      "symbol": "ESAB",
+      "name": "ESAB"
+    },
+    {
+      "symbol": "WTRG",
+      "name": "Essential Utilities"
+    },
+    {
+      "symbol": "ESS",
+      "name": "Essex Property Trust"
+    },
+    {
+      "symbol": "EL",
+      "name": "Estée Lauder Companies (The)"
+    },
+    {
+      "symbol": "ETSY",
+      "name": "Etsy"
+    },
+    {
+      "symbol": "EEFT",
+      "name": "Euronet Worldwide"
+    },
+    {
+      "symbol": "EVR",
+      "name": "Evercore"
+    },
+    {
+      "symbol": "EG",
+      "name": "Everest Group"
+    },
+    {
+      "symbol": "EVRG",
+      "name": "Evergy"
+    },
+    {
+      "symbol": "P",
+      "name": "Everpure"
+    },
+    {
+      "symbol": "ES",
+      "name": "Eversource Energy"
+    },
+    {
+      "symbol": "ECG",
+      "name": "Everus Construction Group"
+    },
+    {
+      "symbol": "EXEL",
+      "name": "Exelixis"
+    },
+    {
+      "symbol": "EXC",
+      "name": "Exelon"
+    },
+    {
+      "symbol": "EXLS",
+      "name": "EXL Service"
+    },
+    {
+      "symbol": "EXE",
+      "name": "Expand Energy"
+    },
+    {
+      "symbol": "EXPE",
+      "name": "Expedia Group"
+    },
+    {
+      "symbol": "EXPD",
+      "name": "Expeditors International"
+    },
+    {
+      "symbol": "EXR",
+      "name": "Extra Space Storage"
+    },
+    {
+      "symbol": "XOM",
+      "name": "ExxonMobil"
+    },
+    {
+      "symbol": "FFIV",
+      "name": "F5, Inc."
+    },
+    {
+      "symbol": "FN",
+      "name": "Fabrinet"
+    },
+    {
+      "symbol": "FDS",
+      "name": "FactSet"
+    },
+    {
+      "symbol": "FICO",
+      "name": "Fair Isaac"
+    },
+    {
+      "symbol": "FAST",
+      "name": "Fastenal"
+    },
+    {
+      "symbol": "FRT",
+      "name": "Federal Realty Investment Trust"
+    },
+    {
+      "symbol": "FDX",
+      "name": "FedEx"
+    },
+    {
+      "symbol": "FDXF",
+      "name": "FedEx Freight"
+    },
+    {
+      "symbol": "FERG",
+      "name": "Ferguson Enterprises"
+    },
+    {
+      "symbol": "FRMI",
+      "name": "Fermi Inc."
+    },
+    {
+      "symbol": "FRVO",
+      "name": "Fervo Energy"
+    },
+    {
+      "symbol": "FNF",
+      "name": "Fidelity National Financial"
+    },
+    {
+      "symbol": "FIS",
+      "name": "Fidelity National Information Services"
+    },
+    {
+      "symbol": "FITB",
+      "name": "Fifth Third Bancorp"
+    },
+    {
+      "symbol": "FIG",
+      "name": "Figma"
+    },
+    {
+      "symbol": "FIGR",
+      "name": "Figure Technology Solutions"
+    },
+    {
+      "symbol": "FAF",
+      "name": "First American Financial Corporation"
+    },
+    {
+      "symbol": "FCNCA",
+      "name": "First Citizens BancShares"
+    },
+    {
+      "symbol": "FHB",
+      "name": "First Hawaiian, Inc."
+    },
+    {
+      "symbol": "FHN",
+      "name": "First Horizon Corporation"
+    },
+    {
+      "symbol": "FR",
+      "name": "First Industrial Realty Trust"
+    },
+    {
+      "symbol": "FSLR",
+      "name": "First Solar"
+    },
+    {
+      "symbol": "FE",
+      "name": "FirstEnergy"
+    },
+    {
+      "symbol": "FISV",
+      "name": "Fiserv"
+    },
+    {
+      "symbol": "FIVE",
+      "name": "Five Below"
+    },
+    {
+      "symbol": "FLEX",
+      "name": "Flex Ltd."
+    },
+    {
+      "symbol": "FND",
+      "name": "Floor & Decor"
+    },
+    {
+      "symbol": "FLS",
+      "name": "Flowserve"
+    },
+    {
+      "symbol": "FLUT",
+      "name": "Flutter Entertainment"
+    },
+    {
+      "symbol": "FNB",
+      "name": "FNB Corporation"
+    },
+    {
+      "symbol": "F",
+      "name": "Ford Motor Company"
+    },
+    {
+      "symbol": "FPS",
+      "name": "Forgent Power Solutions"
+    },
+    {
+      "symbol": "FORM",
+      "name": "FormFactor, Inc."
+    },
+    {
+      "symbol": "FTNT",
+      "name": "Fortinet"
+    },
+    {
+      "symbol": "FTV",
+      "name": "Fortive"
+    },
+    {
+      "symbol": "FBIN",
+      "name": "Fortune Brands Innovations"
+    },
+    {
+      "symbol": "FOXA",
+      "name": "Fox Corporation (Class A)"
+    },
+    {
+      "symbol": "FOX",
+      "name": "Fox Corporation (Class B)"
+    },
+    {
+      "symbol": "BEN",
+      "name": "Franklin Templeton Investments"
+    },
+    {
+      "symbol": "FRHC",
+      "name": "Freedom Holding"
+    },
+    {
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan"
+    },
+    {
+      "symbol": "FRPT",
+      "name": "Freshpet"
+    },
+    {
+      "symbol": "CFR",
+      "name": "Frost Bank"
+    },
+    {
+      "symbol": "FTAI",
+      "name": "FTAI Aviation"
+    },
+    {
+      "symbol": "FCN",
+      "name": "FTI Consulting"
+    },
+    {
+      "symbol": "GLXY",
+      "name": "Galaxy Digital"
+    },
+    {
+      "symbol": "GME",
+      "name": "GameStop"
+    },
+    {
+      "symbol": "GLPI",
+      "name": "Gaming and Leisure Properties"
+    },
+    {
+      "symbol": "GAP",
+      "name": "Gap Inc."
+    },
+    {
+      "symbol": "GRMN",
+      "name": "Garmin"
+    },
+    {
+      "symbol": "IT",
+      "name": "Gartner"
+    },
+    {
+      "symbol": "GTES",
+      "name": "Gates Corporation"
+    },
+    {
+      "symbol": "GE",
+      "name": "GE Aerospace"
+    },
+    {
+      "symbol": "GEHC",
+      "name": "GE HealthCare"
+    },
+    {
+      "symbol": "GEV",
+      "name": "GE Vernova"
+    },
+    {
+      "symbol": "GEN",
+      "name": "Gen Digital"
+    },
+    {
+      "symbol": "GNRC",
+      "name": "Generac"
+    },
+    {
+      "symbol": "GD",
+      "name": "General Dynamics"
+    },
+    {
+      "symbol": "GIS",
+      "name": "General Mills"
+    },
+    {
+      "symbol": "GM",
+      "name": "General Motors"
+    },
+    {
+      "symbol": "G",
+      "name": "Genpact"
+    },
+    {
+      "symbol": "GNTX",
+      "name": "Gentex"
+    },
+    {
+      "symbol": "GPC",
+      "name": "Genuine Parts Company"
+    },
+    {
+      "symbol": "GFL",
+      "name": "GFL Environmental"
+    },
+    {
+      "symbol": "GILD",
+      "name": "Gilead Sciences"
+    },
+    {
+      "symbol": "GTLB",
+      "name": "GitLab"
+    },
+    {
+      "symbol": "GPN",
+      "name": "Global Payments"
+    },
+    {
+      "symbol": "GFS",
+      "name": "GlobalFoundries"
+    },
+    {
+      "symbol": "GSAT",
+      "name": "Globalstar"
+    },
+    {
+      "symbol": "GL",
+      "name": "Globe Life"
+    },
+    {
+      "symbol": "GMED",
+      "name": "Globus Medical"
+    },
+    {
+      "symbol": "GDDY",
+      "name": "GoDaddy"
+    },
+    {
+      "symbol": "GS",
+      "name": "Goldman Sachs"
+    },
+    {
+      "symbol": "GGG",
+      "name": "Graco Inc."
+    },
+    {
+      "symbol": "LOPE",
+      "name": "Grand Canyon Education"
+    },
+    {
+      "symbol": "GPK",
+      "name": "Graphic Packaging"
+    },
+    {
+      "symbol": "GH",
+      "name": "Guardant Health"
+    },
+    {
+      "symbol": "GWRE",
+      "name": "Guidewire Software"
+    },
+    {
+      "symbol": "GXO",
+      "name": "GXO Logistics"
+    },
+    {
+      "symbol": "HAL",
+      "name": "Halliburton"
+    },
+    {
+      "symbol": "HALO",
+      "name": "Halozyme"
+    },
+    {
+      "symbol": "HLNE",
+      "name": "Hamilton Lane"
+    },
+    {
+      "symbol": "THG",
+      "name": "Hanover Insurance"
+    },
+    {
+      "symbol": "HIG",
+      "name": "Hartford (The)"
+    },
+    {
+      "symbol": "HAS",
+      "name": "Hasbro"
+    },
+    {
+      "symbol": "HAYW",
+      "name": "Hayward Holdings"
+    },
+    {
+      "symbol": "HCA",
+      "name": "HCA Healthcare"
+    },
+    {
+      "symbol": "HR",
+      "name": "Healthcare Realty Trust"
+    },
+    {
+      "symbol": "DOC",
+      "name": "Healthpeak Properties"
+    },
+    {
+      "symbol": "HL",
+      "name": "Hecla Mining"
+    },
+    {
+      "symbol": "HEI-A",
+      "name": "HEICO (Class A)"
+    },
+    {
+      "symbol": "HEI",
+      "name": "HEICO (Common)"
+    },
+    {
+      "symbol": "JKHY",
+      "name": "Jack Henry & Associates"
+    },
+    {
+      "symbol": "HSY",
+      "name": "Hershey Company (The)"
+    },
+    {
+      "symbol": "HPE",
+      "name": "Hewlett Packard Enterprise"
+    },
+    {
+      "symbol": "HXL",
+      "name": "Hexcel"
+    },
+    {
+      "symbol": "DINO",
+      "name": "HF Sinclair"
+    },
+    {
+      "symbol": "HLT",
+      "name": "Hilton Worldwide"
+    },
+    {
+      "symbol": "HD",
+      "name": "Home Depot (The)"
+    },
+    {
+      "symbol": "HONA",
+      "name": "Honeywell Aerospace"
+    },
+    {
+      "symbol": "HON",
+      "name": "Honeywell Technologies"
+    },
+    {
+      "symbol": "HRL",
+      "name": "Hormel Foods"
+    },
+    {
+      "symbol": "HST",
+      "name": "Host Hotels & Resorts"
+    },
+    {
+      "symbol": "HLI",
+      "name": "Houlihan Lokey"
+    },
+    {
+      "symbol": "HHH",
+      "name": "Howard Hughes Holdings"
+    },
+    {
+      "symbol": "HWM",
+      "name": "Howmet Aerospace"
+    },
+    {
+      "symbol": "HPQ",
+      "name": "HP Inc."
+    },
+    {
+      "symbol": "HUBB",
+      "name": "Hubbell Incorporated"
+    },
+    {
+      "symbol": "HUBS",
+      "name": "HubSpot"
+    },
+    {
+      "symbol": "HUM",
+      "name": "Humana"
+    },
+    {
+      "symbol": "HBAN",
+      "name": "Huntington Bancshares"
+    },
+    {
+      "symbol": "HII",
+      "name": "Huntington Ingalls Industries"
+    },
+    {
+      "symbol": "H",
+      "name": "Hyatt Hotels"
+    },
+    {
+      "symbol": "IBM",
+      "name": "IBM"
+    },
+    {
+      "symbol": "IDA",
+      "name": "Idacorp"
+    },
+    {
+      "symbol": "IEX",
+      "name": "IDEX Corporation"
+    },
+    {
+      "symbol": "IDXX",
+      "name": "Idexx Laboratories"
+    },
+    {
+      "symbol": "IESC",
+      "name": "IES Holdings"
+    },
+    {
+      "symbol": "ITW",
+      "name": "Illinois Tool Works"
+    },
+    {
+      "symbol": "ILMN",
+      "name": "Illumina, Inc."
+    },
+    {
+      "symbol": "INCY",
+      "name": "Incyte"
+    },
+    {
+      "symbol": "IR",
+      "name": "Ingersoll Rand"
+    },
+    {
+      "symbol": "INGM",
+      "name": "Ingram Micro"
+    },
+    {
+      "symbol": "INGR",
+      "name": "Ingredion"
+    },
+    {
+      "symbol": "INIO",
+      "name": "Innio N.V."
+    },
+    {
+      "symbol": "INSM",
+      "name": "Insmed"
+    },
+    {
+      "symbol": "PODD",
+      "name": "Insulet"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel"
+    },
+    {
+      "symbol": "IBKR",
+      "name": "Interactive Brokers"
+    },
+    {
+      "symbol": "ICE",
+      "name": "Intercontinental Exchange"
+    },
+    {
+      "symbol": "IFF",
+      "name": "International Flavors & Fragrances"
+    },
+    {
+      "symbol": "IP",
+      "name": "International Paper"
+    },
+    {
+      "symbol": "INTU",
+      "name": "Intuit"
+    },
+    {
+      "symbol": "ISRG",
+      "name": "Intuitive Surgical"
+    },
+    {
+      "symbol": "IVZ",
+      "name": "Invesco"
+    },
+    {
+      "symbol": "INVH",
+      "name": "Invitation Homes"
+    },
+    {
+      "symbol": "IONS",
+      "name": "Ionis Pharmaceuticals"
+    },
+    {
+      "symbol": "IONQ",
+      "name": "IonQ"
+    },
+    {
+      "symbol": "IPGP",
+      "name": "IPG Photonics"
+    },
+    {
+      "symbol": "IQV",
+      "name": "IQVIA"
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN"
+    },
+    {
+      "symbol": "IRDM",
+      "name": "Iridium Communications"
+    },
+    {
+      "symbol": "IRM",
+      "name": "Iron Mountain"
+    },
+    {
+      "symbol": "ITT",
+      "name": "ITT Inc."
+    },
+    {
+      "symbol": "JBHT",
+      "name": "J. B. Hunt"
+    },
+    {
+      "symbol": "JBL",
+      "name": "Jabil"
+    },
+    {
+      "symbol": "J",
+      "name": "Jacobs Solutions"
+    },
+    {
+      "symbol": "JHX",
+      "name": "James Hardie Industries"
+    },
+    {
+      "symbol": "JAN",
+      "name": "Janus Living"
+    },
+    {
+      "symbol": "JAZZ",
+      "name": "Jazz Pharmaceuticals"
+    },
+    {
+      "symbol": "JBS",
+      "name": "JBS N.V."
+    },
+    {
+      "symbol": "JEF",
+      "name": "Jefferies Financial Group"
+    },
+    {
+      "symbol": "JMKE",
+      "name": "Jersey Mike's Subs"
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson"
+    },
+    {
+      "symbol": "JCI",
+      "name": "Johnson Controls"
+    },
+    {
+      "symbol": "JLL",
+      "name": "Jones Lang LaSalle"
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase"
+    },
+    {
+      "symbol": "KRMN",
+      "name": "Karman Holdings"
+    },
+    {
+      "symbol": "KBR",
+      "name": "KBR, Inc."
+    },
+    {
+      "symbol": "KVUE",
+      "name": "Kenvue"
+    },
+    {
+      "symbol": "KDP",
+      "name": "Keurig Dr Pepper"
+    },
+    {
+      "symbol": "KEY",
+      "name": "Keycorp"
+    },
+    {
+      "symbol": "KEYS",
+      "name": "Keysight"
+    },
+    {
+      "symbol": "KRC",
+      "name": "Kilroy Realty"
+    },
+    {
+      "symbol": "KMB",
+      "name": "Kimberly-Clark"
+    },
+    {
+      "symbol": "KIM",
+      "name": "Kimco Realty"
+    },
+    {
+      "symbol": "KMI",
+      "name": "Kinder Morgan"
+    },
+    {
+      "symbol": "KNSL",
+      "name": "Kinsale Capital Group"
+    },
+    {
+      "symbol": "KEX",
+      "name": "Kirby Corporation"
+    },
+    {
+      "symbol": "KKR",
+      "name": "KKR & Co. Inc."
+    },
+    {
+      "symbol": "KLAC",
+      "name": "KLA Corporation"
+    },
+    {
+      "symbol": "KVYO",
+      "name": "Klaviyo"
+    },
+    {
+      "symbol": "KNX",
+      "name": "Knight-Swift"
+    },
+    {
+      "symbol": "KHC",
+      "name": "Kraft Heinz"
+    },
+    {
+      "symbol": "KTOS",
+      "name": "Kratos Defense & Security Solutions"
+    },
+    {
+      "symbol": "KR",
+      "name": "Kroger"
+    },
+    {
+      "symbol": "KD",
+      "name": "Kyndryl"
+    },
+    {
+      "symbol": "LHX",
+      "name": "L3Harris"
+    },
+    {
+      "symbol": "LH",
+      "name": "Labcorp"
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research"
+    },
+    {
+      "symbol": "LAMR",
+      "name": "Lamar Advertising"
+    },
+    {
+      "symbol": "LW",
+      "name": "Lamb Weston"
+    },
+    {
+      "symbol": "LSTR",
+      "name": "Landstar"
+    },
+    {
+      "symbol": "LVS",
+      "name": "Las Vegas Sands"
+    },
+    {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor"
+    },
+    {
+      "symbol": "LAZ",
+      "name": "Lazard"
+    },
+    {
+      "symbol": "LEA",
+      "name": "Lear Corporation"
+    },
+    {
+      "symbol": "LDOS",
+      "name": "Leidos"
+    },
+    {
+      "symbol": "LEN",
+      "name": "Lennar (Class A)"
+    },
+    {
+      "symbol": "LEN-B",
+      "name": "Lennar (Class B)"
+    },
+    {
+      "symbol": "LII",
+      "name": "Lennox International"
+    },
+    {
+      "symbol": "DRS",
+      "name": "Leonardo DRS"
+    },
+    {
+      "symbol": "LBRDA",
+      "name": "Liberty Broadband (Series A)"
+    },
+    {
+      "symbol": "LBRDK",
+      "name": "Liberty Broadband (Series C)"
+    },
+    {
+      "symbol": "LBTYA",
+      "name": "Liberty Global (Series A)"
+    },
+    {
+      "symbol": "LBTYK",
+      "name": "Liberty Global (Series C)"
+    },
+    {
+      "symbol": "FWONA",
+      "name": "Liberty Formula 1 (Series A)"
+    },
+    {
+      "symbol": "FWONK",
+      "name": "Liberty Formula 1 (Series C)"
+    },
+    {
+      "symbol": "LLYVA",
+      "name": "Liberty Live (Series A)"
+    },
+    {
+      "symbol": "LLYVK",
+      "name": "Liberty Live (Series C)"
+    },
+    {
+      "symbol": "LLY",
+      "name": "Lilly (Eli)"
+    },
+    {
+      "symbol": "LECO",
+      "name": "Lincoln Electric"
+    },
+    {
+      "symbol": "LNC",
+      "name": "Lincoln Financial"
+    },
+    {
+      "symbol": "LIN",
+      "name": "Linde plc"
+    },
+    {
+      "symbol": "LINE",
+      "name": "Lineage, Inc."
+    },
+    {
+      "symbol": "LAD",
+      "name": "Lithia Motors"
+    },
+    {
+      "symbol": "LFUS",
+      "name": "Littelfuse"
+    },
+    {
+      "symbol": "LYV",
+      "name": "Live Nation Entertainment"
+    },
+    {
+      "symbol": "LKQ",
+      "name": "LKQ Corporation"
+    },
+    {
+      "symbol": "LOAR",
+      "name": "Loar Holdings"
+    },
+    {
+      "symbol": "LMT",
+      "name": "Lockheed Martin"
+    },
+    {
+      "symbol": "L",
+      "name": "Loews Corporation"
+    },
+    {
+      "symbol": "LPX",
+      "name": "Louisiana-Pacific"
+    },
+    {
+      "symbol": "LOW",
+      "name": "Lowe's"
+    },
+    {
+      "symbol": "LPLA",
+      "name": "LPL Financial"
+    },
+    {
+      "symbol": "LULU",
+      "name": "Lululemon Athletica"
+    },
+    {
+      "symbol": "LITE",
+      "name": "Lumentum"
+    },
+    {
+      "symbol": "LYFT",
+      "name": "Lyft"
+    },
+    {
+      "symbol": "LYB",
+      "name": "LyondellBasell"
+    },
+    {
+      "symbol": "MTB",
+      "name": "M&T Bank"
+    },
+    {
+      "symbol": "MTSI",
+      "name": "MACOM Technology Solutions"
+    },
+    {
+      "symbol": "M",
+      "name": "Macy's, Inc."
+    },
+    {
+      "symbol": "MDGL",
+      "name": "Madrigal Pharmaceuticals"
+    },
+    {
+      "symbol": "MANH",
+      "name": "Manhattan Associates"
+    },
+    {
+      "symbol": "CART",
+      "name": "Maplebear Inc."
+    },
+    {
+      "symbol": "MPC",
+      "name": "Marathon Petroleum"
+    },
+    {
+      "symbol": "MKL",
+      "name": "Markel"
+    },
+    {
+      "symbol": "MKTX",
+      "name": "MarketAxess"
+    },
+    {
+      "symbol": "MAR",
+      "name": "Marriott International"
+    },
+    {
+      "symbol": "MRSH",
+      "name": "Marsh McLennan"
+    },
+    {
+      "symbol": "MLM",
+      "name": "Martin Marietta Materials"
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology"
+    },
+    {
+      "symbol": "MAS",
+      "name": "Masco"
+    },
+    {
+      "symbol": "MTZ",
+      "name": "MasTec"
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard"
+    },
+    {
+      "symbol": "MTDR",
+      "name": "Matador Resources"
+    },
+    {
+      "symbol": "MTCH",
+      "name": "Match Group"
+    },
+    {
+      "symbol": "MAT",
+      "name": "Mattel"
+    },
+    {
+      "symbol": "MKC",
+      "name": "McCormick & Company"
+    },
+    {
+      "symbol": "MCD",
+      "name": "McDonald's"
+    },
+    {
+      "symbol": "MCK",
+      "name": "McKesson"
+    },
+    {
+      "symbol": "MDU",
+      "name": "MDU Resources"
+    },
+    {
+      "symbol": "MPT",
+      "name": "Medical Properties Trust"
+    },
+    {
+      "symbol": "MDLN",
+      "name": "Medline Inc."
+    },
+    {
+      "symbol": "MEDP",
+      "name": "Medpace"
+    },
+    {
+      "symbol": "MDT",
+      "name": "Medtronic"
+    },
+    {
+      "symbol": "MRK",
+      "name": "Merck & Co."
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms"
+    },
+    {
+      "symbol": "MET",
+      "name": "Metlife"
+    },
+    {
+      "symbol": "MTD",
+      "name": "Mettler Toledo"
+    },
+    {
+      "symbol": "MTG",
+      "name": "MGIC Investment Corporation"
+    },
+    {
+      "symbol": "MGM",
+      "name": "MGM Resorts International"
+    },
+    {
+      "symbol": "MCHP",
+      "name": "Microchip Technology"
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft"
+    },
+    {
+      "symbol": "MSTR",
+      "name": "MicroStrategy"
+    },
+    {
+      "symbol": "MAA",
+      "name": "Mid-America Apartment Communities"
+    },
+    {
+      "symbol": "MFP",
+      "name": "Midera Food Processing"
+    },
+    {
+      "symbol": "MIDD",
+      "name": "Middleby"
+    },
+    {
+      "symbol": "TIGO",
+      "name": "Millicom"
+    },
+    {
+      "symbol": "MRP",
+      "name": "Millrose Properties"
+    },
+    {
+      "symbol": "MKSI",
+      "name": "MKS Instruments"
+    },
+    {
+      "symbol": "MBGL",
+      "name": "Mobility Global"
+    },
+    {
+      "symbol": "MRNA",
+      "name": "Moderna"
+    },
+    {
+      "symbol": "MOD",
+      "name": "Modine Manufacturing"
+    },
+    {
+      "symbol": "MHK",
+      "name": "Mohawk Industries"
+    },
+    {
+      "symbol": "MOH",
+      "name": "Molina Healthcare"
+    },
+    {
+      "symbol": "TAP",
+      "name": "Molson Coors"
+    },
+    {
+      "symbol": "MDLZ",
+      "name": "Mondelez International"
+    },
+    {
+      "symbol": "MDB",
+      "name": "MongoDB Inc."
+    },
+    {
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems"
+    },
+    {
+      "symbol": "MNST",
+      "name": "Monster Beverage"
+    },
+    {
+      "symbol": "MCO",
+      "name": "Moody's Corporation"
+    },
+    {
+      "symbol": "MS",
+      "name": "Morgan Stanley"
+    },
+    {
+      "symbol": "MORN",
+      "name": "Morningstar, Inc."
+    },
+    {
+      "symbol": "MOS",
+      "name": "Mosaic Company (The)"
+    },
+    {
+      "symbol": "MSI",
+      "name": "Motorola Solutions"
+    },
+    {
+      "symbol": "MP",
+      "name": "MP Materials"
+    },
+    {
+      "symbol": "MSA",
+      "name": "MSA Safety"
+    },
+    {
+      "symbol": "MSM",
+      "name": "MSC Industrial Direct"
+    },
+    {
+      "symbol": "MSCI",
+      "name": "MSCI"
+    },
+    {
+      "symbol": "MSGK",
+      "name": "MSG Knickerbockers"
+    },
+    {
+      "symbol": "MSGR",
+      "name": "MSG Rangers"
+    },
+    {
+      "symbol": "MLI",
+      "name": "Mueller Industries"
+    },
+    {
+      "symbol": "MUSA",
+      "name": "Murphy USA"
+    },
+    {
+      "symbol": "NDAQ",
+      "name": "Nasdaq, Inc."
+    },
+    {
+      "symbol": "NTRA",
+      "name": "Natera"
+    },
+    {
+      "symbol": "NFG",
+      "name": "National Fuel Gas"
+    },
+    {
+      "symbol": "NTAP",
+      "name": "Netapp"
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix, Inc."
+    },
+    {
+      "symbol": "NBIX",
+      "name": "Neurocrine Biosciences"
+    },
+    {
+      "symbol": "NYT",
+      "name": "New York Times Company"
+    },
+    {
+      "symbol": "NEU",
+      "name": "NewMarket"
+    },
+    {
+      "symbol": "NEM",
+      "name": "Newmont"
+    },
+    {
+      "symbol": "NWSA",
+      "name": "News Corp (Class A)"
+    },
+    {
+      "symbol": "NWS",
+      "name": "News Corp (Class B)"
+    },
+    {
+      "symbol": "NXST",
+      "name": "Nexstar Media Group"
+    },
+    {
+      "symbol": "NEE",
+      "name": "NextEra Energy"
+    },
+    {
+      "symbol": "NXT",
+      "name": "Nextpower"
+    },
+    {
+      "symbol": "NIQ",
+      "name": "NIQ Global Intelligence"
+    },
+    {
+      "symbol": "NKE",
+      "name": "Nike, Inc."
+    },
+    {
+      "symbol": "NI",
+      "name": "NiSource"
+    },
+    {
+      "symbol": "NNN",
+      "name": "NNN Reit"
+    },
+    {
+      "symbol": "NDSN",
+      "name": "Nordson"
+    },
+    {
+      "symbol": "NSC",
+      "name": "Norfolk Southern"
+    },
+    {
+      "symbol": "NTRS",
+      "name": "Northern Trust"
+    },
+    {
+      "symbol": "NOC",
+      "name": "Northrop Grumman"
+    },
+    {
+      "symbol": "NCLH",
+      "name": "Norwegian Cruise Line Holdings"
+    },
+    {
+      "symbol": "NOV",
+      "name": "NOV Inc."
+    },
+    {
+      "symbol": "NRG",
+      "name": "NRG Energy"
+    },
+    {
+      "symbol": "NU",
+      "name": "Nubank"
+    },
+    {
+      "symbol": "NUE",
+      "name": "Nucor"
+    },
+    {
+      "symbol": "NTNX",
+      "name": "Nutanix"
+    },
+    {
+      "symbol": "NVT",
+      "name": "nVent Electric"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "Nvidia"
+    },
+    {
+      "symbol": "NVR",
+      "name": "NVR, Inc."
+    },
+    {
+      "symbol": "ORLY",
+      "name": "O'Reilly Auto Parts"
+    },
+    {
+      "symbol": "OXY",
+      "name": "Occidental Petroleum"
+    },
+    {
+      "symbol": "OGE",
+      "name": "OGE Energy"
+    },
+    {
+      "symbol": "OKLO",
+      "name": "Oklo Inc."
+    },
+    {
+      "symbol": "OKTA",
+      "name": "Okta, Inc."
+    },
+    {
+      "symbol": "ODFL",
+      "name": "Old Dominion Freight Line"
+    },
+    {
+      "symbol": "ORI",
+      "name": "Old Republic International"
+    },
+    {
+      "symbol": "OLN",
+      "name": "Olin Corporation"
+    },
+    {
+      "symbol": "OLLI",
+      "name": "Ollie's Bargain Outlet"
+    },
+    {
+      "symbol": "OHI",
+      "name": "Omega Healthcare Investors"
+    },
+    {
+      "symbol": "OMC",
+      "name": "Omnicom Group"
+    },
+    {
+      "symbol": "ONON",
+      "name": "On Holding AG"
+    },
+    {
+      "symbol": "ON",
+      "name": "ON Semiconductor"
+    },
+    {
+      "symbol": "OMF",
+      "name": "OneMain Financial"
+    },
+    {
+      "symbol": "OKE",
+      "name": "Oneok"
+    },
+    {
+      "symbol": "ONTO",
+      "name": "Onto Innovation"
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation"
+    },
+    {
+      "symbol": "OGN",
+      "name": "Organon & Co."
+    },
+    {
+      "symbol": "OSK",
+      "name": "Oshkosh Corporation"
+    },
+    {
+      "symbol": "OTIS",
+      "name": "Otis Worldwide"
+    },
+    {
+      "symbol": "OVV",
+      "name": "Ovintiv"
+    },
+    {
+      "symbol": "OC",
+      "name": "Owens Corning"
+    },
+    {
+      "symbol": "PCAR",
+      "name": "Paccar"
+    },
+    {
+      "symbol": "PKG",
+      "name": "Packaging Corporation of America"
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies"
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks"
+    },
+    {
+      "symbol": "PH",
+      "name": "Parker Hannifin"
+    },
+    {
+      "symbol": "PSN",
+      "name": "Parsons Corporation"
+    },
+    {
+      "symbol": "PAYX",
+      "name": "Paychex"
+    },
+    {
+      "symbol": "PAYC",
+      "name": "Paycom"
+    },
+    {
+      "symbol": "PCTY",
+      "name": "Paylocity"
+    },
+    {
+      "symbol": "PYPL",
+      "name": "PayPal"
+    },
+    {
+      "symbol": "PEGA",
+      "name": "Pegasystems"
+    },
+    {
+      "symbol": "PAG",
+      "name": "Penske Automotive Group"
+    },
+    {
+      "symbol": "PNR",
+      "name": "Pentair"
+    },
+    {
+      "symbol": "PEN",
+      "name": "Penumbra, Inc."
+    },
+    {
+      "symbol": "PPLI",
+      "name": "People Inc."
+    },
+    {
+      "symbol": "PEP",
+      "name": "PepsiCo"
+    },
+    {
+      "symbol": "PFGC",
+      "name": "Performance Food Group"
+    },
+    {
+      "symbol": "PR",
+      "name": "Permian Resources"
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer"
+    },
+    {
+      "symbol": "PCG",
+      "name": "PG&E Corporation"
+    },
+    {
+      "symbol": "PM",
+      "name": "Philip Morris International"
+    },
+    {
+      "symbol": "PSX",
+      "name": "Phillips 66"
+    },
+    {
+      "symbol": "PPC",
+      "name": "Pilgrim's Pride"
+    },
+    {
+      "symbol": "PNFP",
+      "name": "Pinnacle Financial Partners"
+    },
+    {
+      "symbol": "PNW",
+      "name": "Pinnacle West Capital"
+    },
+    {
+      "symbol": "PINS",
+      "name": "Pinterest"
+    },
+    {
+      "symbol": "PLNT",
+      "name": "Planet Fitness"
+    },
+    {
+      "symbol": "PL",
+      "name": "Planet Labs"
+    },
+    {
+      "symbol": "PNC",
+      "name": "PNC Financial Services"
+    },
+    {
+      "symbol": "POOL",
+      "name": "Pool Corporation"
+    },
+    {
+      "symbol": "BPOP",
+      "name": "Popular, Inc."
+    },
+    {
+      "symbol": "POST",
+      "name": "Post Holdings"
+    },
+    {
+      "symbol": "POWL",
+      "name": "Powell Industries"
+    },
+    {
+      "symbol": "PPG",
+      "name": "PPG Industries"
+    },
+    {
+      "symbol": "PPL",
+      "name": "PPL Corporation"
+    },
+    {
+      "symbol": "TROW",
+      "name": "T. Rowe Price"
+    },
+    {
+      "symbol": "PRI",
+      "name": "Primerica"
+    },
+    {
+      "symbol": "PRMB",
+      "name": "Primo Brands"
+    },
+    {
+      "symbol": "PRIM",
+      "name": "Primoris Services Corporation"
+    },
+    {
+      "symbol": "PFG",
+      "name": "Principal Financial Group"
+    },
+    {
+      "symbol": "PCOR",
+      "name": "Procore"
+    },
+    {
+      "symbol": "PG",
+      "name": "Procter & Gamble"
+    },
+    {
+      "symbol": "PGR",
+      "name": "Progressive Corporation"
+    },
+    {
+      "symbol": "PLD",
+      "name": "Prologis"
+    },
+    {
+      "symbol": "PB",
+      "name": "Prosperity Bancshares"
+    },
+    {
+      "symbol": "PRU",
+      "name": "Prudential Financial"
+    },
+    {
+      "symbol": "PTC",
+      "name": "PTC Inc."
+    },
+    {
+      "symbol": "PEG",
+      "name": "Public Service Enterprise Group"
+    },
+    {
+      "symbol": "PSA",
+      "name": "Public Storage"
+    },
+    {
+      "symbol": "PHM",
+      "name": "PulteGroup"
+    },
+    {
+      "symbol": "PVH",
+      "name": "PVH Corp."
+    },
+    {
+      "symbol": "QGEN",
+      "name": "Qiagen"
+    },
+    {
+      "symbol": "Q",
+      "name": "Qnity Electronics"
+    },
+    {
+      "symbol": "QRVO",
+      "name": "Qorvo"
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm"
+    },
+    {
+      "symbol": "PWR",
+      "name": "Quanta Services"
+    },
+    {
+      "symbol": "QNT",
+      "name": "Quantinuum"
+    },
+    {
+      "symbol": "QS",
+      "name": "QuantumScape"
+    },
+    {
+      "symbol": "DGX",
+      "name": "Quest Diagnostics"
+    },
+    {
+      "symbol": "QXO",
+      "name": "QXO, Inc."
+    },
+    {
+      "symbol": "RAL",
+      "name": "Ralliant"
+    },
+    {
+      "symbol": "RL",
+      "name": "Ralph Lauren Corporation"
+    },
+    {
+      "symbol": "RMBS",
+      "name": "Rambus"
+    },
+    {
+      "symbol": "RRC",
+      "name": "Range Resources"
+    },
+    {
+      "symbol": "RJF",
+      "name": "Raymond James Financial"
+    },
+    {
+      "symbol": "RYN",
+      "name": "Rayonier"
+    },
+    {
+      "symbol": "RBA",
+      "name": "RB Global"
+    },
+    {
+      "symbol": "RBC",
+      "name": "RBC Bearings"
+    },
+    {
+      "symbol": "O",
+      "name": "Realty Income"
+    },
+    {
+      "symbol": "RDDT",
+      "name": "Reddit"
+    },
+    {
+      "symbol": "RRX",
+      "name": "Regal Rexnord"
+    },
+    {
+      "symbol": "REG",
+      "name": "Regency Centers"
+    },
+    {
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals"
+    },
+    {
+      "symbol": "RF",
+      "name": "Regions Financial Corporation"
+    },
+    {
+      "symbol": "RGA",
+      "name": "Reinsurance Group of America"
+    },
+    {
+      "symbol": "RS",
+      "name": "Reliance, Inc."
+    },
+    {
+      "symbol": "RNR",
+      "name": "RenaissanceRe"
+    },
+    {
+      "symbol": "RGEN",
+      "name": "Repligen"
+    },
+    {
+      "symbol": "RSG",
+      "name": "Republic Services"
+    },
+    {
+      "symbol": "RMD",
+      "name": "Resmed"
+    },
+    {
+      "symbol": "QSR",
+      "name": "Restaurant Brands International"
+    },
+    {
+      "symbol": "RVMD",
+      "name": "Revolution Medicines"
+    },
+    {
+      "symbol": "RVTY",
+      "name": "Revvity"
+    },
+    {
+      "symbol": "REXR",
+      "name": "Rexford Industrial"
+    },
+    {
+      "symbol": "REYN",
+      "name": "Reynolds Consumer Products"
+    },
+    {
+      "symbol": "RNG",
+      "name": "RingCentral"
+    },
+    {
+      "symbol": "RITM",
+      "name": "Rithm Capital"
+    },
+    {
+      "symbol": "RIVN",
+      "name": "Rivian"
+    },
+    {
+      "symbol": "RLI",
+      "name": "RLI Corp."
+    },
+    {
+      "symbol": "RHI",
+      "name": "Robert Half"
+    },
+    {
+      "symbol": "HOOD",
+      "name": "Robinhood Markets"
+    },
+    {
+      "symbol": "RBLX",
+      "name": "Roblox Corporation"
+    },
+    {
+      "symbol": "RKT",
+      "name": "Rocket Companies"
+    },
+    {
+      "symbol": "RKLB",
+      "name": "Rocket Lab"
+    },
+    {
+      "symbol": "ROK",
+      "name": "Rockwell Automation"
+    },
+    {
+      "symbol": "ROIV",
+      "name": "Roivant Sciences"
+    },
+    {
+      "symbol": "ROL",
+      "name": "Rollins, Inc."
+    },
+    {
+      "symbol": "ROP",
+      "name": "Roper Technologies"
+    },
+    {
+      "symbol": "ROST",
+      "name": "Ross Stores"
+    },
+    {
+      "symbol": "RCL",
+      "name": "Royal Caribbean Group"
+    },
+    {
+      "symbol": "RGLD",
+      "name": "Royal Gold"
+    },
+    {
+      "symbol": "RPRX",
+      "name": "Royalty Pharma"
+    },
+    {
+      "symbol": "RPM",
+      "name": "RPM International"
+    },
+    {
+      "symbol": "RTX",
+      "name": "RTX Corporation"
+    },
+    {
+      "symbol": "RBRK",
+      "name": "Rubrik"
+    },
+    {
+      "symbol": "RYAN",
+      "name": "Ryan Specialty"
+    },
+    {
+      "symbol": "R",
+      "name": "Ryder"
+    },
+    {
+      "symbol": "SPGI",
+      "name": "S&P Global"
+    },
+    {
+      "symbol": "SAIA",
+      "name": "Saia"
+    },
+    {
+      "symbol": "SAIL",
+      "name": "SailPoint"
+    },
+    {
+      "symbol": "SANM",
+      "name": "Sanmina Corporation"
+    },
+    {
+      "symbol": "SAIC",
+      "name": "SAIC"
+    },
+    {
+      "symbol": "CRM",
+      "name": "Salesforce"
+    },
+    {
+      "symbol": "SLM",
+      "name": "Sallie Mae"
+    },
+    {
+      "symbol": "IOT",
+      "name": "Samsara"
+    },
+    {
+      "symbol": "SNDK",
+      "name": "SanDisk"
+    },
+    {
+      "symbol": "SBAC",
+      "name": "SBA Communications"
+    },
+    {
+      "symbol": "HSIC",
+      "name": "Schein (Henry)"
+    },
+    {
+      "symbol": "SLB",
+      "name": "Schlumberger"
+    },
+    {
+      "symbol": "SNDR",
+      "name": "Schneider National"
+    },
+    {
+      "symbol": "SMG",
+      "name": "Scotts Miracle-Gro Company"
+    },
+    {
+      "symbol": "SEB",
+      "name": "Seaboard Corporation"
+    },
+    {
+      "symbol": "SEIC",
+      "name": "SEI Investments Company"
+    },
+    {
+      "symbol": "SRE",
+      "name": "Sempra"
+    },
+    {
+      "symbol": "SMTC",
+      "name": "Semtech"
+    },
+    {
+      "symbol": "ST",
+      "name": "Sensata Technologies"
+    },
+    {
+      "symbol": "S",
+      "name": "SentinelOne"
+    },
+    {
+      "symbol": "SCI",
+      "name": "Service Corporation International"
+    },
+    {
+      "symbol": "NOW",
+      "name": "ServiceNow"
+    },
+    {
+      "symbol": "SN",
+      "name": "SharkNinja"
+    },
+    {
+      "symbol": "SHW",
+      "name": "Sherwin-Williams"
+    },
+    {
+      "symbol": "FOUR",
+      "name": "Shift4"
+    },
+    {
+      "symbol": "SLGN",
+      "name": "Silgan Holdings"
+    },
+    {
+      "symbol": "SPG",
+      "name": "Simon Property Group"
+    },
+    {
+      "symbol": "SSD",
+      "name": "Simpson Manufacturing Company"
+    },
+    {
+      "symbol": "SIRI",
+      "name": "SiriusXM"
+    },
+    {
+      "symbol": "SITE",
+      "name": "SiteOne Landscape Supply"
+    },
+    {
+      "symbol": "SITM",
+      "name": "SiTime"
+    },
+    {
+      "symbol": "SWKS",
+      "name": "Skyworks Solutions"
+    },
+    {
+      "symbol": "SFD",
+      "name": "Smithfield Foods"
+    },
+    {
+      "symbol": "SJM",
+      "name": "J.M. Smucker Company (The)"
+    },
+    {
+      "symbol": "SW",
+      "name": "Smurfit Westrock"
+    },
+    {
+      "symbol": "SNA",
+      "name": "Snap-on"
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake Inc."
+    },
+    {
+      "symbol": "SOFI",
+      "name": "SoFi"
+    },
+    {
+      "symbol": "SOLS",
+      "name": "Solstice Advanced Materials"
+    },
+    {
+      "symbol": "MWH",
+      "name": "SOLV Energy"
+    },
+    {
+      "symbol": "SOLV",
+      "name": "Solventum"
+    },
+    {
+      "symbol": "SGI",
+      "name": "Somnigroup International"
+    },
+    {
+      "symbol": "SON",
+      "name": "Sonoco"
+    },
+    {
+      "symbol": "SHC",
+      "name": "Sotera Health"
+    },
+    {
+      "symbol": "SO",
+      "name": "Southern Company"
+    },
+    {
+      "symbol": "SCCO",
+      "name": "Southern Copper"
+    },
+    {
+      "symbol": "SSB",
+      "name": "SouthState Corporation"
+    },
+    {
+      "symbol": "LUV",
+      "name": "Southwest Airlines"
+    },
+    {
+      "symbol": "SPCX",
+      "name": "SpaceX"
+    },
+    {
+      "symbol": "SPOT",
+      "name": "Spotify"
+    },
+    {
+      "symbol": "SFM",
+      "name": "Sprouts Farmers Market"
+    },
+    {
+      "symbol": "SPXC",
+      "name": "SPX Technologies"
+    },
+    {
+      "symbol": "SSNC",
+      "name": "SS&C Technologies"
+    },
+    {
+      "symbol": "STAG",
+      "name": "STAG Industrial"
+    },
+    {
+      "symbol": "SARO",
+      "name": "StandardAero"
+    },
+    {
+      "symbol": "SWK",
+      "name": "Stanley Black & Decker"
+    },
+    {
+      "symbol": "SBUX",
+      "name": "Starbucks"
+    },
+    {
+      "symbol": "STWD",
+      "name": "Starwood Property Trust"
+    },
+    {
+      "symbol": "STT",
+      "name": "State Street Corporation"
+    },
+    {
+      "symbol": "STLD",
+      "name": "Steel Dynamics"
+    },
+    {
+      "symbol": "STE",
+      "name": "Steris"
+    },
+    {
+      "symbol": "STRL",
+      "name": "Sterling Infrastructure"
+    },
+    {
+      "symbol": "SF",
+      "name": "Stifel"
+    },
+    {
+      "symbol": "SYK",
+      "name": "Stryker Corporation"
+    },
+    {
+      "symbol": "SMMT",
+      "name": "Summit Therapeutics"
+    },
+    {
+      "symbol": "SUI",
+      "name": "Sun Communities"
+    },
+    {
+      "symbol": "SUNB",
+      "name": "Sunbelt Rentals"
+    },
+    {
+      "symbol": "SMCI",
+      "name": "Supermicro"
+    },
+    {
+      "symbol": "SYF",
+      "name": "Synchrony Financial"
+    },
+    {
+      "symbol": "SNPS",
+      "name": "Synopsys"
+    },
+    {
+      "symbol": "SYY",
+      "name": "Sysco"
+    },
+    {
+      "symbol": "TMUS",
+      "name": "T-Mobile US"
+    },
+    {
+      "symbol": "TTWO",
+      "name": "Take-Two Interactive"
+    },
+    {
+      "symbol": "TLN",
+      "name": "Talen Energy"
+    },
+    {
+      "symbol": "TPR",
+      "name": "Tapestry, Inc."
+    },
+    {
+      "symbol": "TRGP",
+      "name": "Targa Resources"
+    },
+    {
+      "symbol": "TGT",
+      "name": "Target Corporation"
+    },
+    {
+      "symbol": "SNX",
+      "name": "TD Synnex"
+    },
+    {
+      "symbol": "FTI",
+      "name": "TechnipFMC"
+    },
+    {
+      "symbol": "TDY",
+      "name": "Teledyne Technologies"
+    },
+    {
+      "symbol": "TFX",
+      "name": "Teleflex"
+    },
+    {
+      "symbol": "TEM",
+      "name": "Tempus AI"
+    },
+    {
+      "symbol": "THC",
+      "name": "Tenet Healthcare"
+    },
+    {
+      "symbol": "TER",
+      "name": "Teradyne"
+    },
+    {
+      "symbol": "WULF",
+      "name": "TeraWulf"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc."
+    },
+    {
+      "symbol": "TTEK",
+      "name": "Tetra Tech"
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments"
+    },
+    {
+      "symbol": "TPL",
+      "name": "Texas Pacific Land Corporation"
+    },
+    {
+      "symbol": "TXRH",
+      "name": "Texas Roadhouse"
+    },
+    {
+      "symbol": "TXT",
+      "name": "Textron"
+    },
+    {
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific"
+    },
+    {
+      "symbol": "TFSL",
+      "name": "Third Federal S&L"
+    },
+    {
+      "symbol": "THO",
+      "name": "Thor Industries"
+    },
+    {
+      "symbol": "TKR",
+      "name": "Timken Company"
+    },
+    {
+      "symbol": "TJX",
+      "name": "TJX Companies"
+    },
+    {
+      "symbol": "TKO",
+      "name": "TKO Group Holdings"
+    },
+    {
+      "symbol": "TOST",
+      "name": "Toast, Inc."
+    },
+    {
+      "symbol": "TOL",
+      "name": "Toll Brothers"
+    },
+    {
+      "symbol": "TTC",
+      "name": "Toro Company (The)"
+    },
+    {
+      "symbol": "TPG",
+      "name": "TPG Inc."
+    },
+    {
+      "symbol": "TSCO",
+      "name": "Tractor Supply Company"
+    },
+    {
+      "symbol": "TTD",
+      "name": "Trade Desk (The)"
+    },
+    {
+      "symbol": "TW",
+      "name": "Tradeweb"
+    },
+    {
+      "symbol": "TT",
+      "name": "Trane Technologies"
+    },
+    {
+      "symbol": "TDG",
+      "name": "TransDigm Group"
+    },
+    {
+      "symbol": "TRU",
+      "name": "TransUnion"
+    },
+    {
+      "symbol": "TNL",
+      "name": "Travel + Leisure Co."
+    },
+    {
+      "symbol": "TRV",
+      "name": "Travelers Companies (The)"
+    },
+    {
+      "symbol": "TREX",
+      "name": "Trex Company, Inc."
+    },
+    {
+      "symbol": "TRMB",
+      "name": "Trimble Inc."
+    },
+    {
+      "symbol": "TFC",
+      "name": "Truist Financial"
+    },
+    {
+      "symbol": "TTMI",
+      "name": "TTM Technologies"
+    },
+    {
+      "symbol": "TWLO",
+      "name": "Twilio"
+    },
+    {
+      "symbol": "TYL",
+      "name": "Tyler Technologies"
+    },
+    {
+      "symbol": "TSN",
+      "name": "Tyson Foods"
+    },
+    {
+      "symbol": "UHAL",
+      "name": "U-Haul"
+    },
+    {
+      "symbol": "UHAL-B",
+      "name": "U-Haul (Series N)"
+    },
+    {
+      "symbol": "USB",
+      "name": "U.S. Bancorp"
+    },
+    {
+      "symbol": "UBER",
+      "name": "Uber"
+    },
+    {
+      "symbol": "UI",
+      "name": "Ubiquiti"
+    },
+    {
+      "symbol": "UDR",
+      "name": "UDR, Inc."
+    },
+    {
+      "symbol": "UGI",
+      "name": "UGI Corporation"
+    },
+    {
+      "symbol": "PATH",
+      "name": "UiPath"
+    },
+    {
+      "symbol": "ULS",
+      "name": "UL Solutions"
+    },
+    {
+      "symbol": "ULTA",
+      "name": "Ulta Beauty"
+    },
+    {
+      "symbol": "UNP",
+      "name": "Union Pacific Corporation"
+    },
+    {
+      "symbol": "UAL",
+      "name": "United Airlines Holdings"
+    },
+    {
+      "symbol": "UPS",
+      "name": "United Parcel Service"
+    },
+    {
+      "symbol": "URI",
+      "name": "United Rentals"
+    },
+    {
+      "symbol": "UTHR",
+      "name": "United Therapeutics"
+    },
+    {
+      "symbol": "UWMC",
+      "name": "United Wholesale Mortgage"
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group"
+    },
+    {
+      "symbol": "U",
+      "name": "Unity Technologies"
+    },
+    {
+      "symbol": "OLED",
+      "name": "Universal Display Corporation"
+    },
+    {
+      "symbol": "UHS",
+      "name": "Universal Health Services"
+    },
+    {
+      "symbol": "UNM",
+      "name": "Unum"
+    },
+    {
+      "symbol": "USFD",
+      "name": "US Foods"
+    },
+    {
+      "symbol": "MTN",
+      "name": "Vail Resorts"
+    },
+    {
+      "symbol": "VLO",
+      "name": "Valero Energy"
+    },
+    {
+      "symbol": "VMI",
+      "name": "Valmont Industries"
+    },
+    {
+      "symbol": "VVV",
+      "name": "Valvoline"
+    },
+    {
+      "symbol": "VEEV",
+      "name": "Veeva Systems"
+    },
+    {
+      "symbol": "VTR",
+      "name": "Ventas, Inc."
+    },
+    {
+      "symbol": "VLTO",
+      "name": "Veralto"
+    },
+    {
+      "symbol": "VRSN",
+      "name": "Verisign"
+    },
+    {
+      "symbol": "VRSK",
+      "name": "Verisk Analytics"
+    },
+    {
+      "symbol": "VZ",
+      "name": "Verizon"
+    },
+    {
+      "symbol": "VSNT",
+      "name": "Versant"
+    },
+    {
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals"
+    },
+    {
+      "symbol": "VRT",
+      "name": "Vertiv"
+    },
+    {
+      "symbol": "VFC",
+      "name": "VF Corporation"
+    },
+    {
+      "symbol": "VTRS",
+      "name": "Viatris"
+    },
+    {
+      "symbol": "VIAV",
+      "name": "Viavi Solutions"
+    },
+    {
+      "symbol": "VICI",
+      "name": "Vici Properties"
+    },
+    {
+      "symbol": "VICR",
+      "name": "Vicor Corporation"
+    },
+    {
+      "symbol": "VIK",
+      "name": "Viking Holdings"
+    },
+    {
+      "symbol": "VKTX",
+      "name": "Viking Therapeutics"
+    },
+    {
+      "symbol": "VNOM",
+      "name": "Viper Energy"
+    },
+    {
+      "symbol": "VIRT",
+      "name": "Virtu Financial"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc."
+    },
+    {
+      "symbol": "VST",
+      "name": "Vistra Corp."
+    },
+    {
+      "symbol": "VMRK",
+      "name": "Vivmark Residential"
+    },
+    {
+      "symbol": "VNT",
+      "name": "Vontier"
+    },
+    {
+      "symbol": "VNO",
+      "name": "Vornado Realty Trust"
+    },
+    {
+      "symbol": "VOYA",
+      "name": "Voya Financial"
+    },
+    {
+      "symbol": "VMC",
+      "name": "Vulcan Materials"
+    },
+    {
+      "symbol": "WPC",
+      "name": "W. P. Carey"
+    },
+    {
+      "symbol": "WRB",
+      "name": "W. R. Berkley Corporation"
+    },
+    {
+      "symbol": "GWW",
+      "name": "W. W. Grainger"
+    },
+    {
+      "symbol": "WAB",
+      "name": "Wabtec"
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart"
+    },
+    {
+      "symbol": "DIS",
+      "name": "Walt Disney Company (The)"
+    },
+    {
+      "symbol": "WM",
+      "name": "Waste Management, Inc."
+    },
+    {
+      "symbol": "WAT",
+      "name": "Waters Corporation"
+    },
+    {
+      "symbol": "WSO",
+      "name": "Watsco"
+    },
+    {
+      "symbol": "WTS",
+      "name": "Watts Water Technologies"
+    },
+    {
+      "symbol": "W",
+      "name": "Wayfair"
+    },
+    {
+      "symbol": "WFRD",
+      "name": "Weatherford International"
+    },
+    {
+      "symbol": "WBS",
+      "name": "Webster Bank"
+    },
+    {
+      "symbol": "WEC",
+      "name": "WEC Energy Group"
+    },
+    {
+      "symbol": "WFC",
+      "name": "Wells Fargo"
+    },
+    {
+      "symbol": "WELL",
+      "name": "Welltower"
+    },
+    {
+      "symbol": "WCC",
+      "name": "Wesco International"
+    },
+    {
+      "symbol": "WST",
+      "name": "West Pharmaceutical Services"
+    },
+    {
+      "symbol": "WAL",
+      "name": "Western Alliance Bancorporation"
+    },
+    {
+      "symbol": "WDC",
+      "name": "Western Digital"
+    },
+    {
+      "symbol": "WU",
+      "name": "Western Union"
+    },
+    {
+      "symbol": "WLK",
+      "name": "Westlake Corporation"
+    },
+    {
+      "symbol": "WEX",
+      "name": "WEX Inc."
+    },
+    {
+      "symbol": "WY",
+      "name": "Weyerhaeuser"
+    },
+    {
+      "symbol": "WHR",
+      "name": "Whirlpool Corporation"
+    },
+    {
+      "symbol": "WTM",
+      "name": "White Mountains Insurance Group"
+    },
+    {
+      "symbol": "WMB",
+      "name": "Williams Companies"
+    },
+    {
+      "symbol": "WSM",
+      "name": "Williams-Sonoma, Inc."
+    },
+    {
+      "symbol": "WTW",
+      "name": "Willis Towers Watson"
+    },
+    {
+      "symbol": "WSC",
+      "name": "WillScot Mobile Mini"
+    },
+    {
+      "symbol": "WING",
+      "name": "Wingstop"
+    },
+    {
+      "symbol": "WTFC",
+      "name": "Wintrust Financial"
+    },
+    {
+      "symbol": "WWD",
+      "name": "Woodward, Inc."
+    },
+    {
+      "symbol": "WDAY",
+      "name": "Workday, Inc."
+    },
+    {
+      "symbol": "WH",
+      "name": "Wyndham Hotels & Resorts"
+    },
+    {
+      "symbol": "WYNN",
+      "name": "Wynn Resorts"
+    },
+    {
+      "symbol": "XE",
+      "name": "X-energy"
+    },
+    {
+      "symbol": "XEL",
+      "name": "Xcel Energy"
+    },
+    {
+      "symbol": "XP",
+      "name": "XP Inc."
+    },
+    {
+      "symbol": "XPO",
+      "name": "XPO, Inc."
+    },
+    {
+      "symbol": "XYL",
+      "name": "Xylem Inc."
+    },
+    {
+      "symbol": "YETI",
+      "name": "Yeti Holdings"
+    },
+    {
+      "symbol": "YUM",
+      "name": "Yum! Brands"
+    },
+    {
+      "symbol": "ZBRA",
+      "name": "Zebra Technologies"
+    },
+    {
+      "symbol": "ZG",
+      "name": "Zillow (Class A)"
+    },
+    {
+      "symbol": "Z",
+      "name": "Zillow (Class C)"
+    },
+    {
+      "symbol": "ZBH",
+      "name": "Zimmer Biomet"
+    },
+    {
+      "symbol": "ZION",
+      "name": "Zions Bancorporation"
+    },
+    {
+      "symbol": "ZTS",
+      "name": "Zoetis"
+    },
+    {
+      "symbol": "ZM",
+      "name": "Zoom Communications"
+    },
+    {
+      "symbol": "GTM",
+      "name": "ZoomInfo"
+    },
+    {
+      "symbol": "ZS",
+      "name": "Zscaler"
+    }
+  ]
+}
