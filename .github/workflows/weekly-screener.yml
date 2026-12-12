@@ -1,54 +1,69 @@
 name: Weekly Top 50 Screener Cache
 
 on:
-  # Ejecución automática semanal.
-  # GitHub Actions usa UTC.
-  # Sábado a las 13:00 hora de Madrid:
-  # - En horario de invierno CET, Madrid = UTC+1, por tanto serían las 12:00 UTC.
-  # - En horario de verano CEST, Madrid = UTC+2, por tanto serían las 11:00 UTC.
-  #
-  # Como GitHub cron no permite zona horaria dinámica, dejamos 11:00 UTC.
-  # En horario de verano ejecutará a las 13:00 Madrid.
-  # En horario de invierno ejecutará a las 12:00 Madrid.
   schedule:
-    - cron: "0 11 * * 6"
-
-  # Permite ejecución manual desde la pestaña Actions de GitHub.
+    - cron: '0 11 * * 6' # Sábado, 11:00 UTC
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: weekly-top-50-screener
+  cancel-in-progress: false
+
 jobs:
   update-screener-cache:
-    name: Generate and commit weekly Top 50 screener
     runs-on: ubuntu-latest
     timeout-minutes: 180
-
+    env:
+      SCREENER_USER_AGENT: 'StockQualityAnalyzer/1.0 (+https://github.com/${{ github.repository }})'
+      SCREENER_CONCURRENCY: '2'
+      SCREENER_LIMIT: '0'
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: "22"
-          cache: "npm"
+          node-version: '22'
 
-      - name: Install dependencies
-        run: npm ci
-
+      # El generador solo importa módulos nativos de Node.
       - name: Generate Top 50 screener cache
-        run: npm run screener:weekly
-
-      - name: Check generated screener file exists
         run: |
-          test -f public/data/screener-top-50.json
-          echo "Generated screener cache:"
-          ls -lh public/data/screener-top-50.json
+          touch "$RUNNER_TEMP/screener-start"
+          npm run screener:weekly
 
-      - name: Commit updated screener cache
+      - name: Verify fresh ranking and snapshots
+        run: |
+          test public/data/screener-top-50.json -nt "$RUNNER_TEMP/screener-start"
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          const load = name => JSON.parse(readFileSync(`public/data/${name}.json`, 'utf8'));
+          const data = load('screener-top-50');
+          const symbols = new Set();
+          for (const key of ['sp500','nasdaq100','russell1000']) {
+            const index = load(`universe/${key}`);
+            assert.equal(index.fetchedAt,data.indexInfo[key].fetchedAt);
+            assert.equal(index.items.length,data.indexInfo[key].count);
+            index.items.forEach(x => symbols.add(x.symbol));
+          }
+          assert.equal(symbols.size,data.universeCount);
+          assert(data.scoredCount>=0.9*symbols.size && data.scoredCount<=symbols.size);
+          assert.equal(data.top50.length,50);
+          assert.equal(new Set(data.top50.map(x=>x.symbol)).size,50);
+          data.top50.forEach((x,i)=>{
+            assert.equal(x.rank,i+1);
+            assert(symbols.has(x.symbol));
+            assert(!i || x.globalScore<=data.top50[i-1].globalScore);
+            for (const key of ['globalScore','qualityScore','financialHealthScore','profitabilityScore','growthScore','valuationScore','technicalScore']) {
+              assert(Number.isFinite(x[key]) && x[key]>=0 && x[key]<=100);
+            }
+          });
+          console.log(data.indexInfo, data.scoredCount, 'scored');
+          JS
+
+      - name: Commit ranking and snapshots together
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update weekly top 50 screener cache"
-          file_pattern: public/data/screener-top-50.json
+          commit_message: 'chore: update weekly top 50 screener and universe'
+          file_pattern: 'public/data/screener-top-50.json public/data/universe/*.json'
