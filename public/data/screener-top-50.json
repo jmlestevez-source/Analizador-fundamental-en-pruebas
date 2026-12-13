@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:38:43.781Z",
+  "generatedAt": "2026-12-13T02:38:57.155Z",
   "sources": {
     "sp500": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
     "nasdaq100": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies",
@@ -7,17 +7,17 @@
   },
   "indexInfo": {
     "sp500": {
-      "fetchedAt": "2026-12-12T20:35:28.790Z",
+      "fetchedAt": "2026-12-13T02:35:40.875Z",
       "fallback": false,
       "count": 503
     },
     "nasdaq100": {
-      "fetchedAt": "2026-12-12T20:35:32.302Z",
+      "fetchedAt": "2026-12-13T02:35:44.390Z",
       "fallback": false,
       "count": 101
     },
     "russell1000": {
-      "fetchedAt": "2026-12-12T20:35:35.839Z",
+      "fetchedAt": "2026-12-13T02:35:47.904Z",
       "fallback": false,
       "count": 1023
     }
@@ -244,21 +244,20 @@
     },
     {
       "rank": 13,
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
+      "symbol": "CBOE",
+      "name": "Cboe Global Markets, Inc.",
       "sources": [
         "sp500",
-        "nasdaq100",
         "russell1000"
       ],
       "globalScore": 84,
-      "qualityScore": 96,
-      "financialHealthScore": 86,
-      "profitabilityScore": 100,
-      "growthScore": 100,
-      "valuationScore": 59,
-      "technicalScore": 75,
-      "price": 350.8,
+      "qualityScore": 89,
+      "financialHealthScore": 83,
+      "profitabilityScore": 91,
+      "growthScore": 93,
+      "valuationScore": 54,
+      "technicalScore": 100,
+      "price": 374.47,
       "currency": "USD"
     },
     {
@@ -280,23 +279,6 @@
     },
     {
       "rank": 15,
-      "symbol": "NBIX",
-      "name": "Neurocrine Biosciences, Inc.",
-      "sources": [
-        "russell1000"
-      ],
-      "globalScore": 84,
-      "qualityScore": 87,
-      "financialHealthScore": 100,
-      "profitabilityScore": 97,
-      "growthScore": 60,
-      "valuationScore": 61,
-      "technicalScore": 100,
-      "price": 166.64,
-      "currency": "USD"
-    },
-    {
-      "rank": 16,
       "symbol": "EXLS",
       "name": "ExlService Holdings, Inc.",
       "sources": [
@@ -313,7 +295,7 @@
       "currency": "USD"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "symbol": "FTNT",
       "name": "Fortinet, Inc.",
       "sources": [
@@ -332,22 +314,39 @@
       "currency": "USD"
     },
     {
-      "rank": 18,
-      "symbol": "MPWR",
-      "name": "Monolithic Power Systems, Inc.",
+      "rank": 17,
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
       "sources": [
         "sp500",
         "nasdaq100",
         "russell1000"
       ],
       "globalScore": 83,
-      "qualityScore": 94,
-      "financialHealthScore": 91,
-      "profitabilityScore": 91,
+      "qualityScore": 96,
+      "financialHealthScore": 86,
+      "profitabilityScore": 100,
       "growthScore": 100,
-      "valuationScore": 33,
-      "technicalScore": 100,
-      "price": 1361.21,
+      "valuationScore": 54,
+      "technicalScore": 75,
+      "price": 350.8,
+      "currency": "USD"
+    },
+    {
+      "rank": 18,
+      "symbol": "HALO",
+      "name": "Halozyme Therapeutics, Inc.",
+      "sources": [
+        "russell1000"
+      ],
+      "globalScore": 83,
+      "qualityScore": 93,
+      "financialHealthScore": 78,
+      "profitabilityScore": 100,
+      "growthScore": 100,
+      "valuationScore": 64,
+      "technicalScore": 75,
+      "price": 100.24,
       "currency": "USD"
     },
     {
@@ -389,24 +388,6 @@
     },
     {
       "rank": 21,
-      "symbol": "CBOE",
-      "name": "Cboe Global Markets, Inc.",
-      "sources": [
-        "sp500",
-        "russell1000"
-      ],
-      "globalScore": 83,
-      "qualityScore": 89,
-      "financialHealthScore": 83,
-      "profitabilityScore": 91,
-      "growthScore": 93,
-      "valuationScore": 50,
-      "technicalScore": 100,
-      "price": 374.47,
-      "currency": "USD"
-    },
-    {
-      "rank": 22,
       "symbol": "NXPI",
       "name": "NXP Semiconductors N.V.",
       "sources": [
@@ -421,6 +402,23 @@
       "valuationScore": 74,
       "technicalScore": 75,
       "price": 252,
+      "currency": "USD"
+    },
+    {
+      "rank": 22,
+      "symbol": "NBIX",
+      "name": "Neurocrine Biosciences, Inc.",
+      "sources": [
+        "russell1000"
+      ],
+      "globalScore": 83,
+      "qualityScore": 87,
+      "financialHealthScore": 100,
+      "profitabilityScore": 97,
+      "growthScore": 60,
+      "valuationScore": 56,
+      "technicalScore": 100,
+      "price": 166.64,
       "currency": "USD"
     },
     {
@@ -497,19 +495,21 @@
     },
     {
       "rank": 27,
-      "symbol": "HALO",
-      "name": "Halozyme Therapeutics, Inc.",
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems, Inc.",
       "sources": [
+        "sp500",
+        "nasdaq100",
         "russell1000"
       ],
       "globalScore": 82,
-      "qualityScore": 93,
-      "financialHealthScore": 78,
-      "profitabilityScore": 100,
+      "qualityScore": 94,
+      "financialHealthScore": 91,
+      "profitabilityScore": 91,
       "growthScore": 100,
-      "valuationScore": 59,
-      "technicalScore": 75,
-      "price": 100.24,
+      "valuationScore": 26,
+      "technicalScore": 100,
+      "price": 1361.21,
       "currency": "USD"
     },
     {
@@ -532,20 +532,20 @@
     },
     {
       "rank": 29,
-      "symbol": "IR",
-      "name": "Ingersoll Rand Inc.",
+      "symbol": "GWW",
+      "name": "W.W. Grainger, Inc.",
       "sources": [
         "sp500",
         "russell1000"
       ],
       "globalScore": 82,
-      "qualityScore": 79,
-      "financialHealthScore": 79,
-      "profitabilityScore": 75,
-      "growthScore": 85,
-      "valuationScore": 73,
+      "qualityScore": 86,
+      "financialHealthScore": 86,
+      "profitabilityScore": 81,
+      "growthScore": 93,
+      "valuationScore": 50,
       "technicalScore": 100,
-      "price": 85.06,
+      "price": 1425.41,
       "currency": "USD"
     },
     {
@@ -640,24 +640,6 @@
     },
     {
       "rank": 35,
-      "symbol": "GWW",
-      "name": "W.W. Grainger, Inc.",
-      "sources": [
-        "sp500",
-        "russell1000"
-      ],
-      "globalScore": 81,
-      "qualityScore": 86,
-      "financialHealthScore": 86,
-      "profitabilityScore": 81,
-      "growthScore": 93,
-      "valuationScore": 44,
-      "technicalScore": 100,
-      "price": 1425.41,
-      "currency": "USD"
-    },
-    {
-      "rank": 36,
       "symbol": "NYT",
       "name": "The New York Times Company",
       "sources": [
@@ -674,7 +656,7 @@
       "currency": "USD"
     },
     {
-      "rank": 37,
+      "rank": 36,
       "symbol": "STE",
       "name": "STERIS plc",
       "sources": [
@@ -689,6 +671,24 @@
       "valuationScore": 63,
       "technicalScore": 100,
       "price": 251.33,
+      "currency": "USD"
+    },
+    {
+      "rank": 37,
+      "symbol": "IR",
+      "name": "Ingersoll Rand Inc.",
+      "sources": [
+        "sp500",
+        "russell1000"
+      ],
+      "globalScore": 81,
+      "qualityScore": 79,
+      "financialHealthScore": 79,
+      "profitabilityScore": 75,
+      "growthScore": 85,
+      "valuationScore": 66,
+      "technicalScore": 100,
+      "price": 85.06,
       "currency": "USD"
     },
     {
