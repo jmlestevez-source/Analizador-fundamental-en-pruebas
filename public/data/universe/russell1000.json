@@ -1,7 +1,7 @@
 {
   "source": "russell1000",
   "url": "https://en.wikipedia.org/wiki/List_of_Russell_1000_companies",
-  "fetchedAt": "2026-12-13T02:35:47.904Z",
+  "fetchedAt": "2026-12-19T15:42:58.340Z",
   "items": [
     {
       "symbol": "MMM",
@@ -270,6 +270,10 @@
     {
       "symbol": "AR",
       "name": "Antero Resources"
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic"
     },
     {
       "symbol": "AON",
