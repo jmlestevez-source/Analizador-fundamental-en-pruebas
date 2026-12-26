@@ -1,7 +1,7 @@
 {
   "source": "nasdaq100",
   "url": "https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies",
-  "fetchedAt": "2026-12-19T15:42:54.808Z",
+  "fetchedAt": "2026-12-26T16:46:39.306Z",
   "items": [
     {
       "symbol": "ADBE",
@@ -14,10 +14,6 @@
     {
       "symbol": "ABNB",
       "name": "Airbnb"
-    },
-    {
-      "symbol": "ALNY",
-      "name": "Alnylam Pharmaceuticals"
     },
     {
       "symbol": "GOOGL",
@@ -42,6 +38,10 @@
     {
       "symbol": "ADI",
       "name": "Analog Devices"
+    },
+    {
+      "symbol": "ANT",
+      "name": "Anthropic"
     },
     {
       "symbol": "AAPL",
@@ -120,10 +120,6 @@
       "name": "Copart"
     },
     {
-      "symbol": "CRWV",
-      "name": "CoreWeave"
-    },
-    {
       "symbol": "COST",
       "name": "Costco"
     },
@@ -138,10 +134,6 @@
     {
       "symbol": "DDOG",
       "name": "Datadog"
-    },
-    {
-      "symbol": "DXCM",
-      "name": "DexCom"
     },
     {
       "symbol": "FANG",
@@ -172,8 +164,16 @@
       "name": "GE HealthCare"
     },
     {
+      "symbol": "GM",
+      "name": "General Motors"
+    },
+    {
       "symbol": "GILD",
       "name": "Gilead Sciences"
+    },
+    {
+      "symbol": "HLT",
+      "name": "Hilton Worldwide"
     },
     {
       "symbol": "HONA",
@@ -204,6 +204,10 @@
       "name": "Keurig Dr Pepper"
     },
     {
+      "symbol": "KMB",
+      "name": "Kimberly-Clark"
+    },
+    {
       "symbol": "KLAC",
       "name": "KLA Corporation"
     },
@@ -228,16 +232,16 @@
       "name": "Marvell Technology"
     },
     {
+      "symbol": "MDLN",
+      "name": "Medline Inc."
+    },
+    {
       "symbol": "MELI",
       "name": "Mercado Libre"
     },
     {
       "symbol": "META",
       "name": "Meta Platforms"
-    },
-    {
-      "symbol": "MCHP",
-      "name": "Microchip Technology"
     },
     {
       "symbol": "MU",
@@ -286,10 +290,6 @@
     {
       "symbol": "ORLY",
       "name": "O'Reilly Automotive"
-    },
-    {
-      "symbol": "ODFL",
-      "name": "Old Dominion Freight Line"
     },
     {
       "symbol": "PCAR",
